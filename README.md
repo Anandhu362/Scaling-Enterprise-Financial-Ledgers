@@ -60,7 +60,7 @@ We didn't just push code. Before flipping the switch on the production branch, w
 3. Deployed the frontend to instantly connect to the newly populated live state.
 
 <p align="center">
-  <img src="./docs/assets/production-dashboard.png" alt="Live Production Dashboard" width="850">
+  <img src="./docs/assets/production-dashboard.jpg" alt="Live Production Dashboard" width="850">
   <br>
   <em>Fig 4: The fully synced production dashboard operating on the new architecture.</em>
 </p>
